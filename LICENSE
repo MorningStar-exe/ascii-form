@@ -1,0 +1,27 @@
+ASCII Form
+Copyright (c) 2026 STAR (GitHub: MorningStar-exe). All rights reserved.
+
+You may download the released ASCII Form app from its official page and use
+it free of charge, for private and commercial work. Everything you make with it
+belongs to you.
+
+Without written permission from the copyright holder, you may not:
+
+- copy, change or reuse the source code or any part of it,
+- publish, share, sell, rent or sublicense the app or its source code,
+- offer it, or anything based on it, under this or another name.
+
+Being able to read the source code gives you no right to use it beyond what is
+stated here, what the terms of the website hosting it allow, or what the law
+allows regardless of this text.
+
+ASCII Form includes other people's software, which stays under its own
+license: Python (PSF License), Qt and PySide6 (LGPL 3.0), Pillow (MIT-CMU),
+NumPy (BSD 3-Clause) and the PyInstaller loader (GPL with an exception for
+bundled apps). Nothing above limits the rights those licenses give you,
+including replacing the LGPL libraries and examining the app to debug such
+changes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR
+ANY DAMAGE ARISING FROM ITS USE.
