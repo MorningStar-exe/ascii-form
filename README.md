@@ -7,7 +7,9 @@
 **Turn pictures, GIFs and videos into living ASCII art.**<br>
 Paint on it, make it move, and export it in up to 12K. Free, and it works offline.
 
-<b>Coming soon to the Microsoft Store</b>
+<a href="https://apps.microsoft.com/detail/9PG8W2HQGF4F"><img src="images/download.svg" alt="Get it from the Microsoft Store" height="56"></a>
+
+or <a href="../../releases/latest/download/ASCII-Form.exe"><b>download it from GitHub</b></a> (one file, 47 MB, no installation)
 
 Windows 10 and 11
 
@@ -60,6 +62,9 @@ Work is backed up while you go, and every change can be undone.
 
 ## Good to know
 
+- **Store or GitHub?** Both are the same app. The Store version installs without a warning and updates
+  itself. The GitHub file isn't signed, so Windows may say it "protected your PC". If you downloaded it
+  from this page, choose **More info**, then **Run anyway**.
 - Videos open up to their first minute. Some phone videos need Microsoft's HEVC extension.
 - Everything happens on your computer. Nothing is uploaded, and there is no account. See
   [Privacy](PRIVACY.md).
