@@ -22,6 +22,22 @@ sharp. Drag the divider to compare it with the original.
 
 <img src="images/compare.png" alt="The original on the left and its ASCII version on the right" width="100%">
 
+## Bring your own worlds
+
+<table>
+<tr>
+<td width="50%"><img src="images/knight-original.jpg" alt="A knight on horseback looking over a misty valley with a castle"></td>
+<td width="50%"><img src="images/knight-ascii.webp" alt="The same scene drawn with coloured letters"></td>
+</tr>
+<tr align="center"><td><b>Original</b></td><td><b>ASCII</b></td></tr>
+</table>
+
+Then switch on movement, and the clouds start to drift:
+
+<img src="images/knight.webp" alt="The scene in letters, with the sky moving behind the knight" width="100%">
+
+<sub>Scene from ELDEN RING, © Bandai Namco Entertainment / FromSoftware, shown as an example. ASCII Form is not connected to them.</sub>
+
 ## One picture, any mood
 
 <table>
